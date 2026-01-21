@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Watches - Nawaraj Electronics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   <header>
+        <nav class="navbar flex container">
+            <a href="#" class="logo">
+                Nawaraj <span>Electronics</span>
+            </a>
+
+
+        <ul class="navlist flex">
+            <li>
+                <a href="index.html" class="link link-active">Home</a>
+            </li>
+             <li>
+                <a href="shop.html" class="link">Shop</a>
+            </li>
+             <li>
+                <a href="page.html" class="link">Page</a>
+            </li>
+             <li>
+                <a href="blog.html" class="link">Blog</a>
+            </li>
+             <li>
+                <a href="contact.html" class="link">Contact</a>
+            </li>
+            <li class="nav-icons flex">
+                    <a href="#" class="icon"><i class="fa-solid fa-magnifying-glass"></i></a>
+                    <a href="#" class="icon"><i class="fa-solid fa-user"></i></a>
+
+                    
+                    <a href="cart.html" class="icon icon-active position-relative">
+                        <i class="fa-solid fa-shopping-bag"></i>
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" id="cartCount">0</span>
+                    </a>
+           </li>
+
+        </ul>
+
+        <div class="hamburger">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+        </nav>
+    </header>
+<br>
+<br>
+<br>
+
+    <main class="container section">
+        <h2>Watch Collection</h2>
+        <div class="line"></div>
+        <div class="card-container flex wrap">
+            <div class="card sale">
+                <img src="img/w2.jpg">
+                <div class="card-content">
+                    <p class="title">Wooden Wall Watch</p>
+                    <div class="price"><del>Rs.4,500</del> <span class="amount">Rs.3,900</span></div>
+                    <button class="add-to-cart" data-name="Wooden Wall Watch" data-price="3900">Add to Cart</button>
+                </div>
+            </div>
+            <div class="card">
+                <img src="img/w0.jpg">
+                <div class="card-content">
+                    <p class="title">Digital-Analog Watch</p>
+                    <div class="price"><span class="amount">Rs.4,300</span></div>
+                    <button class="add-to-cart" data-name="Digital-Analog Watch" data-price="4300">Add to Cart</button>
+                </div>
+            </div>
+            <div class="card new">
+                <img src="img/w9.jpg">
+                <div class="card-content">
+                    <p class="title">
+                      Peacock Design Watch
+                    </p>
+                <div class="price">
+                    <span class="amount">Rs.1,899</span>
+                </div>
+                    <button class="add-to-cart" data-name="Peacock Design Watch" data-price="1899">Add to Cart</button>
+                </div>
+            </div>    
+            <div class="card ">
+                <img src="img/w4.jpg">
+                <div class="card-content">
+                    <p class="title">
+                      Simple Golden Watch
+                    </p>
+                    <div class="price">
+                        <span class="amount">Rs.450</span>
+                    </div>
+                    <button class="add-to-cart" data-name="Simple Golden Watch" data-price="450">Add to Cart</button>
+                </div>
+            </div>   
+                
+        </div>
+    </main>
+    <div style="margin-top: 30px; text-align: center;">
+        <a href="index.html" class="link"><i class="fa-solid fa-arrow-left"></i> Back to Home</a>
+    </div>  
+    <script src="script.js"></script>
+</body>
+</html>

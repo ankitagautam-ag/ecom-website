@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nawaraj Electronics</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+
+
+
+
+    <!--Navbar here--> 
+    <header>
+
+        <div id="searchOverlay" class="search-overlay">
+    <span class="close-search" onclick="toggleSearch()">&times;</span>
+    <div class="search-content">
+        <form action="shop.html">
+            <input type="text" placeholder="Search for electronics..." name="search" id="searchInput">
+            <button type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </form>
+    </div>
+</div>
+        <nav class="navbar flex container">
+            <a href="#" class="logo">
+                Nawaraj <span>Electronics</span>
+            </a>
+
+
+        <ul class="navlist flex">
+            <li>
+                <a href="#" class="link link-active">Home</a>
+            </li>
+             <li>
+                <a href="shop.html" class="link">Shop</a>
+            </li>
+             <li>
+                <a href="page.html" class="link">Page</a>
+            </li>
+             <li>
+                <a href="blog.html" class="link">Blog</a>
+            </li>
+             <li>
+                <a href="contact.html" class="link">Contact</a>
+            </li>
+            <li class="nav-icons flex">
+                <a href="javascript:void(0)" class="icon" onclick="toggleSearch()">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+    
+            <div class="dropdown d-inline-block">
+                <a href="#" class="icon" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-user"></i>
+                </a>
+            </div>
+
+    <a href="cart.html" class="icon icon-active position-relative">
+        <i class="fa-solid fa-shopping-bag"></i>
+        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" id="cartCount">0</span>
+    </a>
+</li>
+
+        </ul>
+
+        <div class="hamburger">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+        </nav>
+    </header>
+
+
+     <!-- Sections Here -->
+      <main>
+        <section class="hero">
+              <div class="hero-content flex container">
+              <div>
+                <h3>Every Electronics</h3>
+               <h1>New Collection</h1>
+               <h4>Big sale of this month up to <span>45%</span></h4>
+               <a href="shop.html"><button>Shop Now</button></a>
+              </div>
+              </div>
+        </section>
+        <section class="section">
+    <div class="category-container container">
+        
+        <div class="category">
+           <a href="headphones.html" style="text-decoration: none; color: inherit; display: block;">
+              <img src="img/headph.avif" alt="Headphones">
+              <button type="button">Headphones</button>
+           </a>
+        </div>
+
+        <div class="category">
+            <a href="routers.html" class="category-link">
+                <img src="img/routerrr-640x640.png" alt="Router">
+                <button type="button">Routers</button>
+            </a>
+        </div>
+
+        <div class="category">
+            <a href="watches.html" class="category-link">
+                <img src="img/watchhh-640x640.png" alt="Watch">
+                <button type="button">Watches</button>
+            </a>
+        </div>
+
+        <div class="category">
+            <a href="electric.html" class="category-link">
+                <img src="img/electriccc-640x640.png" alt="Electric Items">
+                <button type="button">Electric Items</button>
+            </a>
+        </div>
+    </div>
+</section>
+    </section>
+        <section class="section">
+        <div class="container">
+            <h2>New Products</h2>
+        <div class="line"></div>
+        <div class="card-container flex wrap">    
+                <div class="card sale">
+                    <img src="img/24 inch.jpg">
+                    <div class="card-content">
+                        <p class="title">
+                            New Smart Led Tv 24-inch
+                        </p>
+                        <div class="price">
+                            <del>Rs.30,000</del>
+                            <span class="amount">Rs.26,000</span>
+                        </div>
+                            <button class="add-to-cart" data-name="New Smart Led Tv 24-inch" data-price="26000">Add to Cart</button>
+                    </div>
+                </div>
+                 <div class="card">
+                    <img src="img/airbud1.jpg">
+                    <div class="card-content">
+                        <p class="title">
+                            Earbuds
+                        </p>
+                        <div class="price">
+                            <del>Rs.1,500</del>
+                            <span class="amount">Rs.1,200</span>
+                        </div>
+                            <button class="add-to-cart" data-name="Earbuds" data-price="1200">Add to Cart</button>
+                    </div>
+                </div>    
+                 <div class="card new">
+                    <img src="img/3rod.jpg">
+                    <div class="card-content">
+                        <p class="title">
+                            Winter Special Heater
+                        </p>
+                        <div class="price">
+                            <span class="amount">Rs.2,499</span>
+                        </div>
+                            <button class="add-to-cart" data-name="Winter special Heater" data-price="2499">Add to Cart</button>
+                    </div>
+                </div>    
+                 <div class="card new">
+                    <img src="img/hdph1.jpg">
+                    <div class="card-content">
+                        <p class="title">
+                            New Generation Headphone
+                        </p>
+                        <div class="price">
+                            <span class="amount">Rs.1,650</span>
+                        </div>
+                            <button class="add-to-cart" data-name="New Generation Headphone" data-price="1650">Add to Cart</button>
+                    </div>
+                </div>        
+        </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="sale-container">
+            <h3>New Products 2025</h3>
+            <h1>Electronics Collection</h1>
+            <div class="line"></div>
+            <h4>Big sale</h4>
+            <a href="shop.html"><button>Shop Now</button></a>
+        </div>
+    </section>
+
+
+    <section class="section">
+        <div class="container">
+            <h2>Best Sale</h2>
+
+             <div class="card-container flex wrap">    
+                <div class="card">
+                    <img src="img/airbud1.jpg">
+                    <div class="card-content">
+                        <p class="title">
+                            High Quality Airbuds
+                        </p>
+                        <div class="price">
+                            <span class="amount">Rs.2,600</span>
+                        </div>
+                            <button class="add-to-cart" data-name="High Quality Earbuds" data-price="2600">Add to Cart</button>
+                    </div>
+                </div>
+                 <div class="card sale">
+                    <img src="img/baltra.jpg">
+                    <div class="card-content">
+                        <p class="title">
+                            Electric Jug-Baltra
+                        </p>
+                        <div class="price">
+                            <del>Rs.1,500</del>
+                            <span class="amount">Rs.1,200</span>
+                        </div>
+                            <button class="add-to-cart" data-name="Electric Jug-Baltra" data-price="1200">Add to Cart</button>
+                    </div>
+                </div>    
+                 <div class="card ">
+                    <img src="img/r2.jpg">
+                    <div class="card-content">
+                        <p class="title">
+                            4-Antenna Powerful router
+                        </p>
+                        <div class="price">
+                            <span class="amount">Rs.2199</span>
+                        </div>
+                            <button class="add-to-cart" data-name="4-Antenna Powerful router" data-price="2199">Add to Cart</button>
+                    </div>
+                </div>    
+                 <div class="card ">
+                    <img src="img/2 rod.jpg">
+                    <div class="card-content">
+                        <p class="title">
+                            2-Rod Heater
+                        </p>
+                        <div class="price">
+                            <span class="amount">Rs.999</span>
+                        </div>
+                            <button class="add-to-cart" data-name="2-Rod Heater" data-price="999">Add to Cart</button>
+                    </div>
+                </div>  
+                </div>
+                     <div class="card-container flex wrap">    
+                <div class="card">
+                    <img src="img/mob1.jpg">
+                    <div class="card-content">
+                        <p class="title">
+                            Samsung A55 5G<br>
+                            Storage:12/256GB
+                        </p>
+                        <div class="price">
+                            <span class="amount">Rs.67,999</span>
+                        </div>
+                            <button class="add-to-cart" data-name="Samsung A55 5G" data-price="67999">Add to Cart</button>
+                    </div>
+                </div>
+                 <div class="card sale">
+                    <img src="img/mob 3.avif">
+                    <div class="card-content">
+                        <p class="title">
+                           Iphone 17 Pro Max</br>
+                           storage:2TB
+                        </p>
+                        <div class="price">
+                            <del>Rs.4,12,000</del>
+                            <span class="amount">Rs.3,97,999</span>
+                        </div>
+                            <button class="add-to-cart" data-name="Iphone 17 Pro Max" data-price="397999">Add to Cart</button>
+                    </div>
+                </div>    
+                 <div class="card ">
+                    <img src="img/mob2.webp">
+                    <div class="card-content">
+                        <p class="title">
+                            Redmi Note 15 pro<br>
+                            Storage:8/256GB                      
+                        </p>
+                        <div class="price">
+                            <span class="amount">Rs.39,999</span>
+                        </div>
+                            <button class="add-to-cart" data-name="Redmi Note 15 pro" data-price="39999">Add to Cart</button>
+                    </div>
+                </div>    
+                 <div class="card ">
+                    <img src="img/mob4.jpg">
+                    <div class="card-content">
+                        <p class="title">
+                            OPPO A55</br>
+                            Storage:4/128GB
+                        </p>
+                        <div class="price">
+                            <span class="amount">Rs.14,499</span>
+                        </div>
+                            <button class="add-to-cart" data-name="OPPO A55" data-price="14499">Add to Cart</button>
+                    </div>
+                </div>  
+                </div>
+             <div class="card-container flex wrap">    
+                <div class="card sale">
+                    <img src="img/w2.jpg">
+                    <div class="card-content">
+                        <p class="title">
+                            Best quality Wooden Wall Watch
+                        </p>
+                        <div class="price">
+                            <del>Rs.4,500</del>
+                            <span class="amount">Rs.3,900</span>
+                        </div>
+                            <button class="add-to-cart" data-name="Best quality Wooden Wall Watch" data-price="3900">Add to Cart</button>
+                    </div>
+                </div>
+                 <div class="card">
+                    <img src="img/w0.jpg">
+                    <div class="card-content">
+                        <p class="title">
+                            Digital-Analog Watch
+                        </p>
+                        <div class="price">
+                            <span class="amount">Rs.4,300</span>
+                        </div>
+                            <button class="add-to-cart" data-name="Digital-Analog Watch" data-price="4300">Add to Cart</button>
+                    </div>
+                </div>    
+                 <div class="card new">
+                    <img src="img/w9.jpg">
+                    <div class="card-content">
+                        <p class="title">
+                            Peacock Design Watch
+                        </p>
+                        <div class="price">
+                            <span class="amount">Rs.1,899</span>
+                        </div>
+                            <button class="add-to-cart" data-name="Peacock Design Watch" data-price="1899">Add to Cart</button>
+                    </div>
+                </div>    
+                 <div class="card ">
+                    <img src="img/w4.jpg">
+                    <div class="card-content">
+                        <p class="title">
+                            Simple Golden Watch
+                        </p>
+                        <div class="price">
+                            <span class="amount">Rs.450</span>
+                        </div>
+                            <button class="add-to-cart" data-name="Simple Golden Watch" data-price="450">Add to Cart</button>
+                    </div>
+                </div>        
+            </div>        
+            <div class="card-container flex wrap">    
+                <div class="card sale">
+                    <img src="img/hdph1.jpg">
+                    <div class="card-content">
+                        <p class="title">
+                            Solid Pro-12 Headphones
+                        </p>
+                        <div class="price">
+                            <del>Rs.1,300</del>
+                            <span class="amount">Rs.1,200</span>
+                        </div>
+                            <button class="add-to-cart" data-name="Solid Pro-12 Headphones" data-price="1200">Add to Cart</button>
+                    </div>
+                </div>
+                 <div class="card">
+                    <img src="img/hd1.jpg">
+                    <div class="card-content">
+                        <p class="title">
+                            Super Headphone
+                        </p>
+                        <div class="price">
+                            <span class="amount">Rs.1,000</span>
+                        </div>
+                            <button class="add-to-cart" data-name="Super Headphone" data-price="1000">Add to Cart</button>
+                    </div>
+                </div>    
+                 <div class="card">
+                    <img src="img/ear2.jpg"></i>
+                    <div class="card-content">
+                        <p class="title">
+                            High Quality Bt-NeckBand
+                        </p>
+                        <div class="price">
+                            <span class="amount">Rs.2,199</span>
+                        </div>
+                            <button class="add-to-cart" data-name="High Quality Bt-NeckBand" data-price="2199">Add to Cart</button>
+                    </div>
+                </div>    
+                 <div class="card">
+                    <img src="img/ear3.jpg">
+                    <div class="card-content">
+                        <p class="title">
+                            Boat Wireless Neckband
+                        </p>
+                        <div class="price">
+                            <span class="amount">Rs.1,650</span>
+                        </div>
+                            <button class="add-to-cart" data-name="Boat Wireless Neckband" data-price="1650">Add to Cart</button>
+                    </div>
+                </div>        
+        </div>       
+         <div class="card-container flex wrap">    
+                <div class="card ">
+                    <img src="img/r1.jpg">
+                    <div class="card-content">
+                        <p class="title">
+                            2-Antenna Router
+                        </p>
+                        <div class="price">
+                            <span class="amount">Rs.1,100</span>
+                        </div>
+                            <button class="add-to-cart" data-name="2-Antenna Router" data-price="1100">Add to Cart</button>
+                    </div>
+                </div>
+                 <div class="card">
+                    <img src="img/r2.jpg">
+                    <div class="card-content">
+                        <p class="title">
+                            4-Antenna Best Coverage Router
+                        </p>
+                        <div class="price">
+                            <span class="amount">Rs.2,800</span>
+                        </div>
+                            <button class="add-to-cart" data-name="4-Antenna Best Coverage Router" data-price="2800">Add to Cart</button>
+                    </div>
+                </div>    
+                 <div class="card">
+                    <img src="img/r4.jpg">
+                    <div class="card-content">
+                        <p class="title">
+                            3-Antenna Router
+                        </p>
+                        <div class="price">
+                            <span class="amount">Rs.2,499</span>
+                        </div>
+                            <button class="add-to-cart" data-name="3-Antenna Router" data-price="2499">Add to Cart</button>
+                    </div>
+                </div>    
+                 <div class="card">
+                    <img src="img/r6.jpg">
+                    <div class="card-content">
+                        <p class="title">
+                           LB-link Router
+                        </p>
+                        <div class="price">
+                            <span class="amount">Rs.1,900</span>
+                        </div>
+                            <button class="add-to-cart" data-name="LB-link Router" data-price="1900">Add to Cart</button>
+                    </div>
+                </div>        
+        </div>     
+        </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="secondary-bg">
+            <div class="container flex wrap">
+                <div class="box">
+                    <i class="fa-solid fa-truck"></i>
+                    <h5>
+                        <a href="#">Free Delivery</a>
+                    </h5>
+                    <p class="des">Free Delivery on order over Rs.5000</p>
+                </div>
+                <div class="box">
+                    <i class="fa-solid fa-money-bill-1"></i>
+                    <h5>
+                        <a href="#">Cash On Delivery</a>
+                    </h5>
+                    <p class="des">The Internet Trend To Repeat</p>
+                </div>
+                <div class="box">
+                    <i class="fa-solid fa-gift"></i>
+                    <h5>
+                        <a href="#">Gift For All</a>
+                    </h5>
+                    <p class="des">Receive Gifts on buying any products</p>
+                </div>
+                <div class="box">
+                    <i class="fa-solid fa-clock"></i>
+                    <h5>
+                        <a href="#">Opening All Week</a>
+                    </h5>
+                    <p class="des">Sun-Fri: 8:00am-8:00pm<br>
+                             Saturday:8:00am-11:00am</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2>Latest Collection</h2>
+            <div class="line"></div>
+
+
+            <div class="blog-container flex wrap">
+                <div class="blog-box">
+                    <img src="img/tv4.jpg">
+                    <div class="blog-content">
+                        <h3 class="heading">
+                            <a href="#">Best TV 2025</a>
+                        </h3>
+                        <p class="des">Just In!!<br>New Samsung Tv 45-inch in a very affordable price and the best quality found anywhere.</p>
+                        <a href="#" class="blog-link">Read More</a>
+                    </div>
+                </div>
+                <div class="blog-box">
+                    <img src="img/mob 3.avif">
+                    <div class="blog-content">
+                        <h3 class="heading">
+                            <a href="#">Mobile Phone 2025</a>
+                        </h3>
+                        <p class="des">New Iphone 17 Pro Max<br>Don't miss the chance<br>Available with the discount of 5%<br>And get the gift hamper on buying one.</p>
+                        <a href="#" class="blog-link">Read More</a>
+                    </div>
+                </div>
+                <div class="blog-box">
+                    <img src="img/electromax color.jpg">
+                    <div class="blog-content">
+                        <h3 class="heading">
+                            <a href="#">Winter Special Sale</a>
+                        </h3>
+                        <p class="des">Colorful Electric Jug<br>Get one in the ongoing offer of the<br>Winter Sale</p>
+                        <a href="#" class="blog-link">Read More</a>
+                    </div>
+                </div>
+            </div>
+            
+            
+        </div>
+        </div>
+    </section>
+    <section class="section">
+        <div class="secondary-bg">
+            <div class="container flex wrap">
+                    <h3>Sign up for FeedBack</h3>
+
+                    <div class="input-container flex">
+                        <input type="email" name="email" id="email" placeholder="Your Email" autocomplete="off">
+                        <button>Sign Up</button>                     
+                    </div>
+                    <div class="social-icons flex">
+                        <a href="#" class="media">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="media">
+                            <i class="fa-brands fa-x-twitter"></i>
+                        </a>
+                        <a href="#" class="media">
+                            <i class="fa-brands fa-google"></i>
+                        </a>
+                        <a href="#" class="media">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>    
+            </div>
+        </div>
+    </section>
+      </main>
+
+      <section class="section about">
+    <div class="container flex wrap">
+        <div class="about-text">
+            <h2>About Nawaraj Electronics</h2>
+            <div class="line"></div>
+            <p>
+                Nawaraj Electronics is your one-stop destination for the latest and high-quality 
+                electronic gadgets and home appliances. From smart TVs and mobile phones to headphones 
+                and routers, we provide products that combine innovation, style, and affordability.
+            </p>
+            <p>
+                Our mission is to deliver a seamless online shopping experience with fast delivery, 
+                secure payments, and exceptional customer service. Join thousands of satisfied customers 
+                who trust us for their electronics needs.
+            </p>
+            <p>
+                All kinds of services are available as the shop is also located physically in Dholahiti,Lalitpur.
+            </p>
+            <p>Buy, Sell, Repair, and Exchange on all products available</p>
+            <p>
+                One stop solution for every electronic items!!
+            </p>
+        </div>
+        <div class="about-img">
+            <img src="img/logo.png.png" alt="About Nawaraj Electronics">
+        </div>
+    </div>
+</section>
+
+
+
+
+
+      <!-- Footer Here -->
+       <footer>
+        <div class="container flex">
+            <ul class="footer-list">
+                <li>
+                    <a href="#" class="footer-link">About us</a>
+                </li>
+                <li>
+                    <a href="#" class="footer-link">Online Store</a>
+                </li>
+                <li>
+                    <a href="#" class="footer-link">Blog</a>
+                </li>
+                <li>
+                    <a href="#" class="footer-link">Contact Us</a>
+                </li>
+            </ul>
+             <ul class="footer-list">
+                <li>
+                    <a href="#" class="footer-link">Login/Register</a>
+                </li>
+                <li>
+                    <a href="#" class="footer-link">Your Cart</a>
+                </li>
+                <li>
+                    <a href="#" class="footer-link">Wishlist Items</a>
+                </li>
+                <li>
+                    <a href="#" class="footer-link">Checkout</a>
+                </li>
+            </ul>
+             <ul class="footer-list">
+                <li>
+                    <a href="#" class="footer-link">FAQs</a>
+                </li>
+                <li>
+                    <a href="#" class="footer-link">Term of Service</a>
+                </li>
+                <li>
+                    <a href="#" class="footer-link">Privacy Policy</a>
+                </li>
+                <li>
+                    <a href="#" class="footer-link">Returns</a>
+                </li>
+            </ul>
+            <ul class="footer-list">
+                <li class="footer-logo">
+                    <a href="#" class="logo">
+                Nawaraj <span>Electronics</span>
+                    </a>
+                </li>
+                <li>
+                    <p class="detail">Dholahiti-14, Lalitpur</p>
+                </li>
+                 <li>
+                    <p class="detail">nawarajelectronics@gmail.com</p>
+                </li>
+                 <li>
+                    <p class="detail">+977 9849120991</p>
+                </li>
+            </ul>
+
+            <div class="footer-bottom">
+                <p>
+                    Copyright &copy;2025 
+                    <a href="#" class="footer-link">NawarajElectronics.</a>            
+                </p>
+            </div>
+           </div> 
+       </footer>
+     <script>
+document.addEventListener("DOMContentLoaded", function () {
+    const hamburger = document.querySelector(".hamburger");
+    const navlist = document.querySelector(".navlist");
+
+    hamburger.addEventListener("click", function () {
+        navlist.classList.toggle("active");
+    });
+});
+
+
+function toggleSearch() {
+    const overlay = document.getElementById("searchOverlay");
+    const input = document.getElementById("searchInput");
+    
+    if (overlay.style.display === "block") {
+        overlay.style.display = "none";
+    } else {
+        overlay.style.display = "block";
+        input.focus(); // Automatically focus so user can type immediately
+    }
+}
+
+// Close search if user presses "Esc" key
+document.addEventListener('keydown', function(event) {
+    if (event.key === "Escape") {
+        document.getElementById("searchOverlay").style.display = "none";
+    }
+});
+</script>
+
+<script src="script.js"></script>
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+</body>
+</html>

@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - Nawaraj Electronics</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <header>
+        <nav class="navbar flex container">
+            <a href="#" class="logo">
+                Nawaraj <span>Electronics</span>
+            </a>
+
+
+        <ul class="navlist flex">
+            <li>
+                <a href="index.html" class="link">Home</a>
+            </li>
+             <li>
+                <a href="shop.html" class="link link-active">Shop</a>
+            </li>
+             <li>
+                <a href="page.html" class="link">Page</a>
+            </li>
+             <li>
+                <a href="blog.html" class="link">Blog</a>
+            </li>
+             <li>
+                <a href="contact.html" class="link">Contact</a>
+            </li>
+            <li class="nav-icons flex">
+                    <a href="#" class="icon"><i class="fa-solid fa-magnifying-glass"></i></a>
+                    <a href="#" class="icon"><i class="fa-solid fa-user"></i></a>
+
+                    
+                    <a href="cart.html" class="icon icon-active position-relative">
+                        <i class="fa-solid fa-shopping-bag"></i>
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" id="cartCount">0</span>
+                    </a>
+           </li>
+
+        </ul>
+
+        <div class="hamburger">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+        </nav>
+    </header>
+    <br>
+    <br>
+    <br>
+
+    <main class="container section">
+        <h2 class="text-center">All Products</h2>
+        <div class="line"></div>
+        
+        <div class="card-container flex wrap" id="productGrid">
+            <div class="card">
+                <img src="img/mob 3.avif">
+                <div class="card-content">
+                    <p class="title">Iphone 17 Pro Max</p>
+                    <div class="price">
+                        <span class="amount">Rs.3,97,999</span>
+                    </div>
+                    <button class="add-to-cart" data-name="Iphone 17 Pro Max" data-price="397999">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="card">
+                    <img src="img/airbud1.jpg">
+                    <div class="card-content">
+                        <p class="title">
+                            High Quality Airbuds
+                        </p>
+                        <div class="price">
+                            <span class="amount">Rs.2,600</span>
+                        </div>
+                            <button class="add-to-cart" data-name="High Quality Earbuds" data-price="2600">Add to Cart</button>
+                    </div>
+                </div>
+                 <div class="card sale">
+                    <img src="img/baltra.jpg">
+                    <div class="card-content">
+                        <p class="title">
+                            Electric Jug-Baltra
+                        </p>
+                        <div class="price">
+                            <del>Rs.1,500</del>
+                            <span class="amount">Rs.1,200</span>
+                        </div>
+                            <button class="add-to-cart" data-name="Electric Jug-Baltra" data-price="1200">Add to Cart</button>
+                    </div>
+                </div>    
+                 <div class="card ">
+                    <img src="img/r2.jpg">
+                    <div class="card-content">
+                        <p class="title">
+                            4-Antenna Powerful router
+                        </p>
+                        <div class="price">
+                            <span class="amount">Rs.2199</span>
+                        </div>
+                            <button class="add-to-cart" data-name="4-Antenna Powerful router" data-price="2199">Add to Cart</button>
+                    </div>
+                </div>    
+                 <div class="card ">
+                    <img src="img/2 rod.jpg">
+                    <div class="card-content">
+                        <p class="title">
+                            2-Rod Heater
+                        </p>
+                        <div class="price">
+                            <span class="amount">Rs.999</span>
+                        </div>
+                            <button class="add-to-cart" data-name="2-Rod Heater" data-price="999">Add to Cart</button>
+                    </div>
+                </div>  
+                </div>
+                     <div class="card-container flex wrap">    
+                <div class="card">
+                    <img src="img/mob1.jpg">
+                    <div class="card-content">
+                        <p class="title">
+                            Samsung A55 5G<br>
+                            Storage:12/256GB
+                        </p>
+                        <div class="price">
+                            <span class="amount">Rs.67,999</span>
+                        </div>
+                            <button class="add-to-cart" data-name="Samsung A55 5G" data-price="67999">Add to Cart</button>
+                    </div>
+                </div>
+                 <div class="card sale">
+                    <img src="img/mob 3.avif">
+                    <div class="card-content">
+                        <p class="title">
+                           Iphone 17 Pro Max</br>
+                           storage:2TB
+                        </p>
+                        <div class="price">
+                            <del>Rs.4,12,000</del>
+                            <span class="amount">Rs.3,97,999</span>
+                        </div>
+                            <button class="add-to-cart" data-name="Iphone 17 Pro Max" data-price="397999">Add to Cart</button>
+                    </div>
+                </div>    
+                 <div class="card ">
+                    <img src="img/mob2.webp">
+                    <div class="card-content">
+                        <p class="title">
+                            Redmi Note 15 pro<br>
+                            Storage:8/256GB                      
+                        </p>
+                        <div class="price">
+                            <span class="amount">Rs.39,999</span>
+                        </div>
+                            <button class="add-to-cart" data-name="Redmi Note 15 pro" data-price="39999">Add to Cart</button>
+                    </div>
+                </div>    
+                 <div class="card ">
+                    <img src="img/mob4.jpg">
+                    <div class="card-content">
+                        <p class="title">
+                            OPPO A55</br>
+                            Storage:4/128GB
+                        </p>
+                        <div class="price">
+                            <span class="amount">Rs.14,499</span>
+                        </div>
+                            <button class="add-to-cart" data-name="OPPO A55" data-price="14499">Add to Cart</button>
+                    </div>
+                </div>  
+                </div>
+             <div class="card-container flex wrap">    
+                <div class="card sale">
+                    <img src="img/w2.jpg">
+                    <div class="card-content">
+                        <p class="title">
+                            Best quality Wooden Wall Watch
+                        </p>
+                        <div class="price">
+                            <del>Rs.4,500</del>
+                            <span class="amount">Rs.3,900</span>
+                        </div>
+                            <button class="add-to-cart" data-name="Best quality Wooden Wall Watch" data-price="3900">Add to Cart</button>
+                    </div>
+                </div>
+                 <div class="card">
+                    <img src="img/w0.jpg">
+                    <div class="card-content">
+                        <p class="title">
+                            Digital-Analog Watch
+                        </p>
+                        <div class="price">
+                            <span class="amount">Rs.4,300</span>
+                        </div>
+                            <button class="add-to-cart" data-name="Digital-Analog Watch" data-price="4300">Add to Cart</button>
+                    </div>
+                </div>    
+                 <div class="card new">
+                    <img src="img/w9.jpg">
+                    <div class="card-content">
+                        <p class="title">
+                            Peacock Design Watch
+                        </p>
+                        <div class="price">
+                            <span class="amount">Rs.1,899</span>
+                        </div>
+                            <button class="add-to-cart" data-name="Peacock Design Watch" data-price="1899">Add to Cart</button>
+                    </div>
+                </div>    
+                 <div class="card ">
+                    <img src="img/w4.jpg">
+                    <div class="card-content">
+                        <p class="title">
+                            Simple Golden Watch
+                        </p>
+                        <div class="price">
+                            <span class="amount">Rs.450</span>
+                        </div>
+                            <button class="add-to-cart" data-name="Simple Golden Watch" data-price="450">Add to Cart</button>
+                    </div>
+                </div>        
+            </div>        
+            <div class="card-container flex wrap">    
+                <div class="card sale">
+                    <img src="img/hdph1.jpg">
+                    <div class="card-content">
+                        <p class="title">
+                            Solid Pro-12 Headphones
+                        </p>
+                        <div class="price">
+                            <del>Rs.1,300</del>
+                            <span class="amount">Rs.1,200</span>
+                        </div>
+                            <button class="add-to-cart" data-name="Solid Pro-12 Headphones" data-price="1200">Add to Cart</button>
+                    </div>
+                </div>
+                 <div class="card">
+                    <img src="img/hd1.jpg">
+                    <div class="card-content">
+                        <p class="title">
+                            Super Headphone
+                        </p>
+                        <div class="price">
+                            <span class="amount">Rs.1,000</span>
+                        </div>
+                            <button class="add-to-cart" data-name="Super Headphone" data-price="1000">Add to Cart</button>
+                    </div>
+                </div>    
+                 <div class="card">
+                    <img src="img/ear2.jpg"></i>
+                    <div class="card-content">
+                        <p class="title">
+                            High Quality Bt-NeckBand
+                        </p>
+                        <div class="price">
+                            <span class="amount">Rs.2,199</span>
+                        </div>
+                            <button class="add-to-cart" data-name="High Quality Bt-NeckBand" data-price="2199">Add to Cart</button>
+                    </div>
+                </div>    
+                 <div class="card">
+                    <img src="img/ear3.jpg">
+                    <div class="card-content">
+                        <p class="title">
+                            Boat Wireless Neckband
+                        </p>
+                        <div class="price">
+                            <span class="amount">Rs.1,650</span>
+                        </div>
+                            <button class="add-to-cart" data-name="Boat Wireless Neckband" data-price="1650">Add to Cart</button>
+                    </div>
+                </div>        
+            </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
